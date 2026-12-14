@@ -1,6 +1,13 @@
 {
-  "version": 29,
+  "version": 30,
   "prompts": [
+    {
+      "id": "p014",
+      "title": "Ai Prompt",
+      "category": "Trending",
+      "prompt": "Using the attached reference photo, keep the person's face, hairstyle, skin tone and features exactly the same.",
+      "image": "p014.jpg"
+    },
     {
       "id": "v001",
       "title": "Ai",
