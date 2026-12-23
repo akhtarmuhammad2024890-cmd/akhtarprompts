@@ -1,6 +1,13 @@
 {
-  "version": 33,
+  "version": 34,
   "prompts": [
+    {
+      "id": "p014",
+      "title": "akhtar",
+      "category": "Trending",
+      "prompt": "Using the attached reference photo afghan jvb. jvj. jvh. jfb",
+      "image": "p014.jpg"
+    },
     {
       "id": "v001",
       "title": "Ai",
