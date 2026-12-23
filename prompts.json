@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "prompts": [
     {
       "id": "p014",
@@ -112,9 +112,9 @@
   "categories": [
     "Trending",
     "Girl",
+    "Video Prompt",
     "Traditional",
     "Kids",
-    "DP Prompts",
-    "Video Prompt"
+    "DP Prompts"
   ]
 }
