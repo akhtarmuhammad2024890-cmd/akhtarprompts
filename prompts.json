@@ -1,5 +1,5 @@
 {
-  "version": 37,
+  "version": 38,
   "prompts": [
     {
       "id": "p014",
@@ -110,6 +110,7 @@
     "youtubeUrl": ""
   },
   "categories": [
+    "New",
     "Trending",
     "Traditional",
     "Girl",
