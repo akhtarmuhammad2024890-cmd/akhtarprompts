@@ -1,5 +1,5 @@
 {
-  "version": 39,
+  "version": 40,
   "prompts": [
     {
       "id": "p014",
@@ -107,7 +107,8 @@
     "apkpureUrl": "",
     "telegramUrl": "",
     "whatsappUrl": "",
-    "youtubeUrl": ""
+    "youtubeUrl": "",
+    "customLinks": "[{\"name\":\"TikTok\",\"url\":\"https://www.tiktok.com/@akhtar.muhammad2024\"}]"
   },
   "categories": [
     "New",
