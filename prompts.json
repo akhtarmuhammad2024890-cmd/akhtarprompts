@@ -1,5 +1,5 @@
 {
-  "version": 45,
+  "version": 46,
   "prompts": [
     {
       "id": "p013",
@@ -94,13 +94,17 @@
     "telegramUrl": "",
     "whatsappUrl": "",
     "youtubeUrl": "",
-    "customLinks": "[{\"name\":\"TikTok\",\"url\":\"https://www.tiktok.com/@akhtar.muhammad2024\"}]",
+    "customLinks": "[{\"name\":\"TikTok\",\"url\":\"https://www.tiktok.com/@akhtar.muhammad2024\",\"icon\":\"\"}]",
     "bannerImage": "https://akhtarmuhammad2024890-cmd.github.io/akhtarprompts/banner_1798382024970.jpg",
     "bannerLink": "",
     "taglineText": "",
     "searchHint": "",
     "color1": "#4F46E5",
-    "color2": "#2563EB"
+    "color2": "#2563EB",
+    "apkpureIcon": "",
+    "telegramIcon": "https://akhtarmuhammad2024890-cmd.github.io/akhtarprompts/logo_1798731195165.png",
+    "whatsappIcon": "",
+    "youtubeIcon": ""
   },
   "categories": [
     "New",
