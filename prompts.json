@@ -1,5 +1,5 @@
 {
-  "version": 44,
+  "version": 45,
   "prompts": [
     {
       "id": "p013",
@@ -90,7 +90,7 @@
     "supportEmail": "",
     "privacyUrl": "",
     "shareUrl": "",
-    "apkpureUrl": "",
+    "apkpureUrl": "https://apkpure.com/p/com.akhtar.akhtarpromptstudio",
     "telegramUrl": "",
     "whatsappUrl": "",
     "youtubeUrl": "",
