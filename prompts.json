@@ -1,5 +1,5 @@
 {
-  "version": 46,
+  "version": 47,
   "prompts": [
     {
       "id": "p013",
@@ -101,8 +101,8 @@
     "searchHint": "",
     "color1": "#4F46E5",
     "color2": "#2563EB",
-    "apkpureIcon": "",
-    "telegramIcon": "https://akhtarmuhammad2024890-cmd.github.io/akhtarprompts/logo_1798731195165.png",
+    "apkpureIcon": "https://akhtarmuhammad2024890-cmd.github.io/akhtarprompts/logo_1798732258640.png",
+    "telegramIcon": "",
     "whatsappIcon": "",
     "youtubeIcon": ""
   },
