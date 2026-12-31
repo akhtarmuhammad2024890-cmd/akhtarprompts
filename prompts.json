@@ -1,5 +1,5 @@
 {
-  "version": 47,
+  "version": 48,
   "prompts": [
     {
       "id": "p013",
@@ -94,7 +94,7 @@
     "telegramUrl": "",
     "whatsappUrl": "",
     "youtubeUrl": "",
-    "customLinks": "[{\"name\":\"TikTok\",\"url\":\"https://www.tiktok.com/@akhtar.muhammad2024\",\"icon\":\"\"}]",
+    "customLinks": "[{\"name\":\"TikTok\",\"url\":\"https://www.tiktok.com/@akhtar.muhammad2024\",\"icon\":\"https://akhtarmuhammad2024890-cmd.github.io/akhtarprompts/logo_1798732610302.png\"}]",
     "bannerImage": "https://akhtarmuhammad2024890-cmd.github.io/akhtarprompts/banner_1798382024970.jpg",
     "bannerLink": "",
     "taglineText": "",
