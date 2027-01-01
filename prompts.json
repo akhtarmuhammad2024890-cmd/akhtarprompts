@@ -1,6 +1,13 @@
 {
-  "version": 48,
+  "version": 49,
   "prompts": [
+    {
+      "id": "p014",
+      "title": "Pink Garden Beauty",
+      "category": "Girl",
+      "prompt": "Using the attached reference photo, keep the person's face, hairstyle, skin tone and features exactly the same.\n\nCreate an ultra-realistic professional fashion portrait of the same adult woman. Dress her in a beautiful modest pastel-pink outfit with delicate floral embroidery, elegant long sleeves and a flowing matching scarf.\n\nPOSE: She is sitting gracefully on a beautiful white garden bench, with one hand resting naturally beside her and a gentle confident smile. Her hair is neatly styled with soft natural volume.\n\nBACKGROUND: A breathtaking flower garden filled with pink roses, white blossoms, green leaves and a charming garden pathway.\n\nLIGHTING: Soft golden morning sunlight, beautifully illuminated face, natural shadows and delicate highlights.\n\nCAMERA: Professional 85mm DSLR portrait photography, sharp facial details, realistic skin texture, beautiful depth of field and soft background blur.\n\nSTYLE: Luxury fashion photography, elegant composition, natural beauty, realistic colors, premium editorial quality.\n\nNo text, no logo, no watermark, no extra people.\n\nVertical 9:16 portrait.",
+      "image": "p014.jpg"
+    },
     {
       "id": "p013",
       "title": "Midnight Lantern",
